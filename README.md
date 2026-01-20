@@ -1,5 +1,10 @@
 ## Hi there 👋
 
+Welcome to my GitHub page, here is all the project I've worked on or currently working on, 
+Currently I'm writing this on the 1/20/2026, and I don't have any knowledge about building thing nor how to use GitHub for my own,
+
+Project is coming soon 🚀
+
 <!--
 **kevin-cempron/kevin-cempron** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
